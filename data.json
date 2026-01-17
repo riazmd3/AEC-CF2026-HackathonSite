@@ -1,0 +1,52 @@
+[
+  {
+    "team_id": "CF26001",
+    "domain": "Cybersecurity",
+    "problem_statement": "Healthcare providers lack real-time threat detection for ransomware targeting IoT medical devices, leading to potential patient data breaches and service disruption."
+  },
+  {
+    "team_id": "CF26002",
+    "domain": "Artificial Intelligence",
+    "problem_statement": "Develop an AI-powered system to optimize emergency response routes in urban areas, reducing response times by analyzing real-time traffic patterns and incident data."
+  },
+  {
+    "team_id": "CF26003",
+    "domain": "Blockchain",
+    "problem_statement": "Create a decentralized voting system for educational institutions that ensures transparency, security, and prevents vote tampering while maintaining voter anonymity."
+  },
+  {
+    "team_id": "CF26004",
+    "domain": "Cybersecurity",
+    "problem_statement": "Design a multi-factor authentication system for financial transactions that combines biometric verification, device fingerprinting, and behavioral analytics to prevent fraud."
+  },
+  {
+    "team_id": "CF26005",
+    "domain": "Artificial Intelligence",
+    "problem_statement": "Build an intelligent content moderation system that can detect and filter harmful content across multiple languages while minimizing false positives in social media platforms."
+  },
+  {
+    "team_id": "CF26006",
+    "domain": "Blockchain",
+    "problem_statement": "Implement a supply chain tracking solution using blockchain to ensure authenticity and traceability of pharmaceutical products from manufacturer to end consumer."
+  },
+  {
+    "team_id": "CF26007",
+    "domain": "Cybersecurity",
+    "problem_statement": "Create an automated penetration testing framework that continuously assesses network security vulnerabilities and provides actionable remediation recommendations."
+  },
+  {
+    "team_id": "CF26008",
+    "domain": "Artificial Intelligence",
+    "problem_statement": "Develop a predictive maintenance system for industrial equipment using machine learning to forecast failures and optimize maintenance schedules, reducing downtime and costs."
+  },
+  {
+    "team_id": "CF26009",
+    "domain": "Blockchain",
+    "problem_statement": "Build a transparent and immutable academic credential verification system that allows employers to instantly verify educational qualifications without intermediaries."
+  },
+  {
+    "team_id": "CF26010",
+    "domain": "Cybersecurity",
+    "problem_statement": "Design a secure communication protocol for IoT devices that prevents man-in-the-middle attacks and ensures end-to-end encryption with minimal computational overhead."
+  }
+]

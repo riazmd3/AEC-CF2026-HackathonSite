@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE FEST'26 - Mission Briefing</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- HUD Background Effects -->
+    <div class="hud-overlay">
+      <div class="scan-lines"></div>
+      <div class="grid-overlay"></div>
+      <div class="radar-pulse"></div>
+    </div>
+
+    <!-- Sound Toggle -->
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle Sound">
+      <span id="soundIcon">🔊</span>
+    </button>
+
+    <!-- Welcome Screen -->
+    <section id="welcomeScreen" class="screen active">
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">CLASSIFIED</span>
+        </div>
+        <div class="terminal-content">
+          <div class="logo-section">
+            <h1 class="military-title">ARUNAI ENGINEERING COLLEGE</h1>
+            <div class="divider-line"></div>
+            <h2 class="mission-title">CODE FEST'26</h2>
+            <p class="mission-subtitle">INTERNATIONAL HACKATHON</p>
+          </div>
+          <div class="mission-badge">
+            <span class="badge-text">MISSION BRIEFING</span>
+          </div>
+          <button id="startMission" class="mission-button">
+            <span class="button-text">PRESS TO START MISSION</span>
+            <span class="button-pulse"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team ID Input Screen -->
+    <section id="inputScreen" class="screen">
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">ACCESS PROTOCOL</span>
+        </div>
+        <div class="terminal-content">
+          <div class="input-section">
+            <h2 class="input-title">ENTER TEAM ID</h2>
+            <div class="input-wrapper">
+              <div class="scanner-animation" id="scanner"></div>
+              <input 
+                type="text" 
+                id="teamIdInput" 
+                class="team-id-input" 
+                placeholder="CF26XXX"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <span class="input-cursor">|</span>
+            </div>
+            <button id="submitTeamId" class="mission-button">
+              <span class="button-text">SUBMIT</span>
+              <span class="button-pulse"></span>
+            </button>
+            <div id="errorMessage" class="error-message"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Briefing Screen -->
+    <section id="briefingScreen" class="screen">
+      <div class="terminal-container">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">MISSION BRIEFING</span>
+        </div>
+        <div class="terminal-content">
+          <div id="briefingCard" class="briefing-card">
+            <div class="scroll-animation">
+              <div class="briefing-header">
+                <h2 class="briefing-title">MISSION ACCEPTED</h2>
+                <p class="squad-status">SQUAD READY</p>
+              </div>
+              <div class="briefing-content">
+                <div class="intel-section">
+                  <div class="intel-label">MISSION TYPE:</div>
+                  <div id="domainDisplay" class="intel-value"></div>
+                </div>
+                <div class="divider-briefing"></div>
+                <div class="intel-section">
+                  <div class="intel-label">INTEL REPORT:</div>
+                  <div id="problemDisplay" class="intel-report typewriter"></div>
+                </div>
+              </div>
+              <div class="briefing-footer">
+                <p class="footer-text">GO GO GO!</p>
+              </div>
+            </div>
+          </div>
+          <button id="newMission" class="mission-button secondary">
+            <span class="button-text">CLOSE MISSION</span>
+            <span class="button-pulse"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audio Elements for Sound Files -->
+    <audio id="startMissionSound" preload="auto">
+      <source src="Sounds/Hey guys.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="closeMissionSound" preload="auto">
+      <source src="Sounds/Lets Complete The codem=fest machine.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="missionAcceptedSound" preload="auto"></audio>
+    <audio id="accessDeniedSound" preload="auto"></audio>
+    <audio id="revealSound" preload="auto"></audio>
+
+    <script src="main.js"></script>
+  </body>
+</html>
